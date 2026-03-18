@@ -1,0 +1,8 @@
+{
+  "name": "IA22_AIMEDIAB",
+  "description": "A comprehensive AI Media Studio for generating images, text, and speech using Google's Gemini models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
